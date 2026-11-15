@@ -1,5 +1,5 @@
-const BUILD = "week21-runna-20261109-r2";
-const CACHE = "apt-native-v21-runna-20261109-r2";
+const BUILD = "week22-core-circuit-20261116-r1";
+const CACHE = "apt-native-v22-core-circuit-20261116-r1";
 const ROOT_URL = new URL("./", self.registration.scope).href;
 const INDEX_URL = new URL("./index.html", self.registration.scope).href;
 const ASSETS = ["manifest.json", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "favicon-32.png"];
