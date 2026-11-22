@@ -1,5 +1,5 @@
-STANKO BARBELL CLUB | WEEK 22 WEBSITE UPDATE
-November 16–22, 2026
+STANKO BARBELL CLUB | WEEK 23 WEBSITE UPDATE
+November 23–29, 2026
 
 INSTALLATION
 1. Extract this ZIP and replace index.html and sw.js together in the existing website folder.
@@ -7,23 +7,22 @@ INSTALLATION
 3. Open the same website address. Reload, or tap Check for updates and then Reload if prompted.
 4. Use the same browser and keep its site data to retain workout logs, PRs, bodyweight and photos.
 
-WEEK 22
-Mon 11/16: Legs. After warm-up, GHD sit-ups / Pallof presses; then back squat, RDL, paired leg accessories, and the five-round finisher.
-Tue 11/17: Torso. After warm-up, toes-to-bar; then power and main lifts, including incline barbell bench and pull-ups, accessory pairs, light neck work, and the finisher.
-Wed 11/18: Easy run, 3.25–3.5 miles conversational.
-Thu 11/19: Arms, neck and calves. After warm-up, dead bugs; then shoulder press, accessory pairs, light neck work, and the finisher.
-Fri 11/20: Easy run, 3.25–3.5 miles conversational.
-Sat 11/21: Rest, optional easy mobility and 75 bodyweight floor sit-ups. 3×25 or smaller sets as needed.
-Sun 11/22: Runna 7.5-mile hilly progressive repeat long run:
-  1. 1.75 mi conversational
-  2. 1 mi at 7:55/mi
-  3. 1 mi at 7:30/mi
-  4. 1.75 mi at 8:10/mi
-  5. 1 mi at 7:55/mi
-  6. 1 mi at 7:30/mi
-  Follow Runna’s RPE option if hill grades make the pace targets unsuitable.
+WEEK 23 CHANGES
+- All three lifting days begin with warm-up, 2×25 regular bodyweight floor sit-ups, and 2×6–10 kneeling ab-wheel rollouts.
+- Monday adds barbell reverse lunges, 2×8–10 per leg, after squat/RDL and before the paired leg accessories.
+- Tuesday chest: flat barbell bench press and incline dumbbell flyes.
+- Tuesday back: standalone lat pulldowns; later, low cable rows paired with dumbbell lateral raises. Pulldowns and rows are in separate blocks.
+- Other lifting exercises, accessory pairs and light neck work are retained.
 
-MONDAY, TUESDAY AND THURSDAY FINISHER
-Five rounds of 5 pull-ups, 10 push-ups and 15 air squats. Complete the movements in that order each round. Keep reps controlled and take rests as needed. The athlete-specific stopwatch and log record total time and completed rounds.
+FINISHERS
+Monday: 5 rounds of 10 pull-ups and 20 push-ups. Total: 50 pull-ups and 100 push-ups.
+Tuesday: 5 rounds of 20 sit-ups and 20 air squats. Total: 100 sit-ups and 100 air squats.
+Thursday: 8 rounds of 5 pull-ups, 10 push-ups and 15 air squats. Total: 40 pull-ups, 80 push-ups and 120 air squats.
+The athlete-specific log records completed rounds and total time, including rests.
 
-All 21 earlier weeks, including their original finishers, are retained. Week 22 fills the existing Runna preview. Its former Thursday easy-run logs follow that workout to Friday. No saved workout data is cleared.
+SCHEDULE CARRIED FORWARD
+Monday legs, Tuesday torso, Wednesday 3.25–3.5-mile easy run, Thursday arms/neck/calves, Friday 3.25–3.5-mile easy run, Saturday mobility/rest/75 sit-ups, Sunday long run.
+No new Runna workout was supplied. Sunday's last provided 7.5-mile hilly progressive repeat run is carried forward unchanged:
+1.75 mi conversational; 1 mi at 7:55/mi; 1 mi at 7:30/mi; 1.75 mi at 8:10/mi; 1 mi at 7:55/mi; 1 mi at 7:30/mi.
+
+All 22 earlier weeks and their storage keys are unchanged. The first load after this update opens Week 23. New workouts have new weekly logs; previous set weights, finisher times, PRs, bodyweight and photos stay in their original records.
