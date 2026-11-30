@@ -1,5 +1,5 @@
-const BUILD = "week23-situps-bench-20261123-r1";
-const CACHE = "apt-native-v23-situps-bench-20261123-r1";
+const BUILD = "week24-amrap-whiteboard-20261130-r1";
+const CACHE = "apt-native-v24-amrap-whiteboard-20261130-r1";
 const ROOT_URL = new URL("./", self.registration.scope).href;
 const INDEX_URL = new URL("./index.html", self.registration.scope).href;
 const ASSETS = ["manifest.json", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "favicon-32.png"];
